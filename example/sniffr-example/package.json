@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "predev": "pnpm --dir ../.. build",
-    "dev": "vite",
-    "build": "tsc -b && vite build",
+    "dev": "node initiate && vite",
+    "build": "node initiate && tsc -b && vite build",
     "preview": "vite preview",
     "lint": "eslint ."
   },
