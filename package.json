@@ -69,7 +69,7 @@
   "homepage": "https://github.com/pablo_clueless/sniffr#readme",
   "scripts": {
     "prebuild": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
-    "build": "node init && tsdown && node scripts/postbuild.mjs && node scripts/check-bundle.mjs",
+    "build": "tsdown && node scripts/postbuild.mjs && node scripts/check-bundle.mjs",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
@@ -82,8 +82,6 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "dotenv": "^8.2.0",
-    "node-fetch": "^3.3.2",
     "zustand": "^5.0.8"
   },
   "peerDependencies": {
